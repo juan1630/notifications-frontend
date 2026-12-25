@@ -2,7 +2,7 @@ import type { formRegister } from "../hooks/useRegister";
 
 export const registerClinet = async (payload: formRegister) => {
   try {
-    const url = "http://localhost:3000/users";
+      const url = `${import.meta.env.VITE_URL_API}/users`;
     const response = await fetch(url, {
       method: "post",
       headers: {
