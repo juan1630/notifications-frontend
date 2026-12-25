@@ -23,7 +23,7 @@ export const LoginPage = () => {
 
     if (response.token) {
       setLocalStorageAdapter(response.token);
-      navigate("/home");
+      navigate("/notifications");
     }
   };
 

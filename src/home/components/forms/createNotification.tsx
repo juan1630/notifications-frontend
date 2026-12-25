@@ -19,6 +19,7 @@ export const CreateNotifications = ({ fetchData }: PropData) => {
     };
 
     const response = await createNotificationclient(token, formValue);
+    console.log(response)
     if (response.id) {
       fetchData();
       alert(`Notification sent to ${formValue.sendTo}`);
